@@ -1,0 +1,88 @@
+{
+  "projectType": "saas",
+  "projectName": "Xtreme Fitness",
+  "projectDescription": "A full-stack fitness web application with a React frontend and Express/MongoDB backend, offering public marketing pages, member workouts, a blog, and an admin dashboard with CMS and review management.",
+  "theme": "almond",
+  "primaryColor": "#E84C3D",
+  "lightColor": "#FF7B6E",
+  "darkColor": "#B03228",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/public-pages",
+              "features/authentication",
+              "features/member-portal",
+              "features/admin-dashboard",
+              "features/blog-cms"
+            ]
+          },
+          {
+            "group": "Technical Guide",
+            "pages": [
+              "guides/tech-stack",
+              "guides/project-structure",
+              "guides/environment-setup",
+              "guides/database-seeding"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": ["api/auth"]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "api/users",
+              "api/blogs",
+              "api/messages",
+              "api/reviews",
+              "api/employees",
+              "api/services",
+              "api/subscriptions",
+              "api/exercises",
+              "api/workouts"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Public marketing pages: Home, About, Services, Trainers, Pricing, Blog, Contact",
+    "Role-based authentication with JWT (admin, member, guest roles)",
+    "Member portal with workout sign-up (min-side)",
+    "Admin dashboard with blog CMS, message inbox, and review moderation",
+    "Rich text blog editor powered by Plate.js",
+    "Express REST API backend with MongoDB/Mongoose",
+    "React 19 frontend with TanStack Query for data fetching",
+    "Form validation with React Hook Form and Zod schemas",
+    "Tailwind CSS styling with responsive design"
+  ],
+  "publicApiSurface": [
+    "POST /auth/login",
+    "POST /auth/token",
+    "GET /users, POST /users, GET /users/:id, PUT /users/:id, DELETE /users/:id",
+    "GET /blogs, POST /blogs, GET /blogs/:id, PUT /blogs/:id, DELETE /blogs/:id",
+    "GET /messages, POST /messages, GET /messages/:id, DELETE /messages/:id",
+    "GET /reviews, POST /reviews, GET /reviews/:id, PUT /reviews/:id, DELETE /reviews/:id",
+    "GET /employees, POST /employees, GET /employees/:id, PUT /employees/:id, DELETE /employees/:id",
+    "GET /services, POST /services, GET /services/:id, PUT /services/:id, DELETE /services/:id",
+    "GET /subscriptions, POST /subscriptions, GET /subscriptions/:id, DELETE /subscriptions/:id",
+    "GET /exercises, POST /exercises, GET /exercises/:id, PUT /exercises/:id, DELETE /exercises/:id",
+    "GET /workouts, POST /workouts, GET /workouts/:id, PUT /workouts/:id, DELETE /workouts/:id"
+  ]
+}
